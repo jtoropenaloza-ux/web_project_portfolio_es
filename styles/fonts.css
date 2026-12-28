@@ -1,0 +1,61 @@
+/*
+  ARCHIVO: styles/fonts.css
+  PROPÓSITO: Declara las tipografías locales del proyecto con @font-face.
+  Así no dependemos de Google Fonts y la página carga las fuentes desde /fonts.
+*/
+
+@font-face {
+  /* Define la familia Open Sans en peso regular (400) */
+  font-family: "Open Sans";
+  /* Nombre de la familia tipográfica que usaremos en CSS */
+  src: url("../fonts/OpenSans-Regular.woff2") format("woff2"),
+    /* Fuente moderna woff2 (prioridad, más ligera) */
+    url("../fonts/OpenSans-Regular.woff") format("woff");
+  /* Fallback woff para navegadores más antiguos */
+  font-weight: 400;
+  /* Este archivo corresponde al peso 400 (regular) */
+  font-style: normal;
+  /* Estilo normal (no itálica) */
+}
+
+@font-face {
+  /* Define Open Sans en peso semibold (600) */
+  font-family: "Open Sans";
+  /* Misma familia; el navegador elige por font-weight */
+  src: url("../fonts/OpenSans-SemiBold.woff2") format("woff2"),
+    /* Versión woff2 del semibold */
+    url("../fonts/OpenSans-SemiBold.woff") format("woff");
+  /* Fallback woff del semibold */
+  font-weight: 600;
+  /* Peso 600 = SemiBold (usado en enlaces del hero) */
+  font-style: normal;
+  /* Estilo normal */
+}
+
+@font-face {
+  /* Define Open Sans en peso bold (700) */
+  font-family: "Open Sans";
+  /* Misma familia tipográfica */
+  src: url("../fonts/OpenSans-Bold.woff2") format("woff2"),
+    /* Versión woff2 del bold */
+    url("../fonts/OpenSans-Bold.woff") format("woff");
+  /* Fallback woff del bold */
+  font-weight: 700;
+  /* Peso 700 = Bold (títulos de tarjetas) */
+  font-style: normal;
+  /* Estilo normal */
+}
+
+@font-face {
+  /* Define la familia Archivo (títulos grandes del sitio) */
+  font-family: "Archivo";
+  /* Nombre usado en h1/h2 del diseño */
+  src: url("../fonts/ArchivoBlack-Regular.woff2") format("woff2"),
+    /* Versión woff2 de Archivo Black */
+    url("../fonts/ArchivoBlack-Regular.woff") format("woff");
+  /* Fallback woff de Archivo Black */
+  font-weight: 400;
+  /* En este proyecto la tratamos como peso 400 */
+  font-style: normal;
+  /* Estilo normal */
+}

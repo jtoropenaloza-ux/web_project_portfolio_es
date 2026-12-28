@@ -1,0 +1,85 @@
+/*
+  ARCHIVO: styles/page.css
+  PROPÓSITO: Estilos globales del body (.page).
+  Controla tipografía base, ancho, fondo oscuro con halos teal / esmeralda y color de texto.
+*/
+
+.page {
+  /* Selector del body con class="page" */
+  font-family: "Open Sans", sans-serif;
+  /* Tipografía principal del sitio; sans-serif es el respaldo */
+  font-weight: 400;
+  /* Peso normal por defecto */
+  min-width: 320px;
+  /* Evita que el layout se rompa en pantallas muy estrechas */
+  max-width: 1440px;
+  /* Limita el ancho máximo de la página */
+  margin: 0 auto;
+  /* Centra el bloque horizontalmente */
+  background-color: #0b1210;
+  /* Color de fondo base (verde muy oscuro) */
+  background-image: radial-gradient(
+      /* Primer halo luminoso (arriba-derecha) */
+      900px 900px at calc(50% + 400px) 20%,
+      /* Tamaño y posición del gradiente radial */
+      rgba(20, 184, 166, 0.35),
+      /* Color teal semitransparente del centro */
+      transparent 40%
+      /* Se desvanece a transparente al 40% del radio */
+    ),
+    radial-gradient(
+      /* Segundo halo luminoso (abajo-centro) */
+      900px 900px at 50% 90%,
+      /* Tamaño y posición del segundo gradiente */
+      rgba(16, 185, 129, 0.3),
+      /* Mismo teal semitransparente */
+      transparent 40%
+      /* Fade a transparente */
+    );
+  background-repeat: no-repeat;
+  /* Los gradientes no se repiten como mosaico */
+  color: #f3faf7;
+  /* Color de texto por defecto: blanco verdoso */
+  -webkit-font-smoothing: antialiased;
+  /* Suaviza fuentes en navegadores WebKit (Chrome/Safari) */
+  -moz-osx-font-smoothing: grayscale;
+  /* Suaviza fuentes en Firefox en macOS */
+}
+
+@media screen and (max-width: 1023px) {
+  /* Media query: tablet / pantallas hasta 1023px */
+  .page {
+    /* Reposiciona los halos para tablet */
+    background-image: radial-gradient(
+        900px 900px at 90% 10%,
+        /* Halo superior más a la derecha */
+        rgba(20, 184, 166, 0.35),
+        transparent 40%
+      ),
+      radial-gradient(
+        900px 900px at 50% 90%,
+        /* Halo inferior centrado */
+        rgba(16, 185, 129, 0.3),
+        transparent 40%
+      );
+  }
+}
+
+@media screen and (max-width: 767px) {
+  /* Media query: móvil / pantallas hasta 767px */
+  .page {
+    /* Reposiciona los halos para móvil */
+    background-image: radial-gradient(
+        900px 900px at 50% 5%,
+        /* Halo superior centrado */
+        rgba(20, 184, 166, 0.35),
+        transparent 40%
+      ),
+      radial-gradient(
+        900px 900px at 50% 95%,
+        /* Halo inferior centrado */
+        rgba(16, 185, 129, 0.3),
+        transparent 40%
+      );
+  }
+}

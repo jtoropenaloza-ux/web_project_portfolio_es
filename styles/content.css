@@ -1,0 +1,24 @@
+/*
+  ARCHIVO: styles/content.css
+  PROPÓSITO: Contenedor principal del contenido (.content).
+  Centra el main y define el padding horizontal del sitio.
+*/
+
+.content {
+  /* Selector del <main class="content"> */
+  max-width: 1200px;
+  /* Ancho máximo del contenido interno */
+  margin: 0 auto;
+  /* Centra el contenedor en la página */
+  padding: 0 40px;
+  /* Espacio interno izquierdo y derecho en desktop */
+}
+
+@media screen and (max-width: 767px) {
+  /* Ajuste para pantallas móviles */
+  .content {
+    /* En móvil reducimos el padding lateral */
+    padding: 0 20px;
+    /* 20px a cada lado en móvil */
+  }
+}

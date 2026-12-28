@@ -1,0 +1,32 @@
+/*
+  ARCHIVO: styles/index.css
+  PROPÓSITO: Punto de entrada de todos los estilos.
+  Importa cada hoja en orden para que el navegador las cargue juntas.
+*/
+
+@import "normalize.css";
+/* Carga normalize: resetea estilos por defecto del navegador */
+
+@import "fonts.css";
+/* Carga las tipografías locales (Open Sans y Archivo) */
+
+@import "page.css";
+/* Estilos globales del body (.page): fondo, color, tipografía base */
+
+@import "content.css";
+/* Contenedor principal (.content): ancho máximo y padding lateral */
+
+@import "profile.css";
+/* Sección hero / perfil de la empresa (.profile) */
+
+@import "skills.css";
+/* Sección de stack tecnológico (.skills) */
+
+@import "projects.css";
+/* Sección de productos destacados (.projects) */
+
+@import "card.css";
+/* Componente tarjeta reutilizable (.card) */
+
+@import "footer.css";
+/* Pie de página / contacto (.footer) */

@@ -1,0 +1,39 @@
+.projects {
+  padding: 0 0 100px;
+}
+
+.projects__title {
+  font-family: "Archivo", sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  margin: 0 0 50px;
+}
+
+.projects__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.projects__card {
+  width: calc((100% - 20px) / 2);
+}
+
+@media screen and (max-width: 767px) {
+  .projects {
+    padding: 0 0 60px;
+  }
+
+  .projects__cards {
+    flex-direction: column;
+  }
+
+  .projects__title {
+    font-size: 28px;
+    margin: 0 0 30px;
+  }
+
+  .projects__card {
+    width: 100%;
+  }
+}
