@@ -1,21 +1,11 @@
-# Solucionario — Apex Soft (instructor)
+# Mi Primer portafolio - proyecto sprint 4
 
-Versión completa y autónoma del webinar. Abre `index.html` directamente.
+## Descripción
+Sitio web interacctivo, con distintas especificaciones e informacion dentro del contenido, manejo y uso de diferentes herramientas, y especificaciones de apps, sitios web, y redes sociales distribuidas dentro del proyecto 
 
-## Imágenes propias (no del portafolio)
+## Tecnologías utilizadas
+- HTML5
+- CSS3 (Flexbox, diseño responsivo con `@media`)
 
-| Archivo | Uso |
-|---|---|
-| `images/logo-apexsoft.jpg` | Logo de la empresa (hero) |
-| `images/project-saas.jpg` | Producto 1 (Portal SaaS) |
-| `images/project-crm.jpg` | Producto 2 (App CRM) |
-
-Paleta: fondo `#0b1210`, acento teal `#2dd4bf` / `#0f766e` (ya no usa el violeta del portafolio).
-
-No usa `project-coffee.png` ni `placeholder.png` del portafolio (`es`).
-
-## Cómo usarlo
-
-1. Abre `SOLUCIONARIO/index.html` en el navegador o con Live Server.
-2. Compártelo al final del webinar o cuando un estudiante se atasque.
-3. Las rutas son locales (`./images/`, `./styles/`, `./fonts/`).
+## Demo
+Puedes ver el sitio publicado aquí: https://github.com/jtoropenaloza-ux/web_project_portfolio_es.git
