@@ -8,4 +8,4 @@ Sitio web interacctivo, con distintas especificaciones e informacion dentro del 
 - CSS3 (Flexbox, diseño responsivo con `@media`)
 
 ## Demo
-Puedes ver el sitio publicado aquí: https://github.com/jtoropenaloza-ux/web_project_portfolio_es.git
+Puedes ver el sitio publicado aquí: https://jtoropenaloza-ux.github.io/web_project_portfolio_es/
